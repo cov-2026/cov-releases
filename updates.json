@@ -3,16 +3,16 @@
   "products": {
     "covdiary": {
       "windows": {
-        "version": "8.3.0",
+        "version": "1.1",
         "notes": [
           "새 버전이 나오면 시작할 때 알려 드리고 바로 업데이트할 수 있습니다.",
           "설정에서 디스코드로 오류 신고와 기능 요청을 보낼 수 있습니다.",
-          "비밀번호를 설정할 때 분실 경고를 표시합니다."
+          "비밀번호를 잊어도 다시 열 수 있도록 복구 키를 내 구글 드라이브에 보관할 수 있습니다."
         ],
-        "page": "https://github.com/cov-2026/cov-releases/releases/tag/2026-12-23",
-        "url": "https://github.com/cov-2026/cov-releases/releases/download/2026-12-23/COVDIARY.exe",
-        "sha256": "41d8362bf49258b6ed1bf2aa9690b4533557866b665e44d43174266133ebb70b",
-        "size": 54898755
+        "page": "https://github.com/cov-2026/cov-releases/releases/tag/v1.1",
+        "url": "https://github.com/cov-2026/cov-releases/releases/download/v1.1/COVDIARY.exe",
+        "sha256": "1244285747a5962441086f33981f0a0255b4b02ea2eaa94560ba3d4be1fa509c",
+        "size": 54912175
       }
     },
     "covlog": {
@@ -22,8 +22,8 @@
           "새 버전이 나오면 시작할 때 알려 드리고 바로 업데이트할 수 있습니다.",
           "설정에서 디스코드로 오류 신고와 기능 요청을 보낼 수 있습니다."
         ],
-        "page": "https://github.com/cov-2026/cov-releases/releases/tag/2026-12-23",
-        "url": "https://github.com/cov-2026/cov-releases/releases/download/2026-12-23/COVLOG.exe",
+        "page": "https://github.com/cov-2026/cov-releases/releases/tag/v1.1",
+        "url": "https://github.com/cov-2026/cov-releases/releases/download/v1.1/COVLOG.exe",
         "sha256": "433ce973cd489fae93453e9e62ea1ef9f879b3aba5f4aa26cf1a5ad883cc1224",
         "size": 24013665
       }
