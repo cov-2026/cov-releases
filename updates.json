@@ -31,21 +31,16 @@
     },
     "coveditor": {
       "windows": {
-        "version": "1.1.3",
+        "version": "1.1.4",
         "notes": [
+          "다른 창에 다녀온 뒤 한글 입력이 끊기고 화면 왼쪽 위에 작은 입력 창이 뜨던 문제를 고쳤습니다.",
           "작품을 여러 PC에서 쓰면 모든 PC를 업데이트해 주세요. 1.1.1에서 다시 저장하면 진행 상태, 라벨, 표지 같은 새 정보가 사라집니다.",
-          "긴 원고에서 글자를 입력할 때 느려지던 문제를 줄였습니다.",
-          "작품 설정에 등장인물, 관계도, 플롯, 세계관, 타임라인을 모았습니다.",
-          "보드에서 카드를 여러 장 골라 함께 옮기고 묶고, Ctrl+Z로 되돌릴 수 있습니다.",
-          "카드의 항목, 진행 상태, 라벨을 직접 정할 수 있습니다.",
-          "작품 정보와 표지를 넣고, 지운 작품은 작품 휴지통에서 되돌릴 수 있습니다.",
-          "원고 메뉴의 간격에서 문단 첫 줄 들여쓰기를 바꿀 수 있습니다.",
-          "라이트 테마와 그레이 테마의 색을 다듬었습니다."
+          "작품 설정에 등장인물, 관계도, 플롯, 세계관, 타임라인을 모으고, 문단 첫 줄 들여쓰기를 원고 메뉴의 간격에 넣었습니다(1.1.3)."
         ],
-        "page": "https://github.com/cov-2026/cov-releases/releases/tag/v1.1.3",
-        "url": "https://github.com/cov-2026/cov-releases/releases/download/v1.1.3/COVwriter.exe",
-        "sha256": "141ba9f84e6714998f29fedd61413695e38bd232f7fc5ba182e7a2f2ec7c0af2",
-        "size": 1951232
+        "page": "https://github.com/cov-2026/cov-releases/releases/tag/v1.1.4",
+        "url": "https://github.com/cov-2026/cov-releases/releases/download/v1.1.4/COVwriter.exe",
+        "sha256": "132a7930328bab895147dcaa355bbf3e54c93830e76ef7c33dc6c52096ee73e3",
+        "size": 1951744
       }
     }
   }
