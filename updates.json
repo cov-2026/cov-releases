@@ -33,16 +33,18 @@
     },
     "coveditor": {
       "windows": {
-        "version": "1.1.5",
+        "version": "1.1.6",
         "notes": [
-          "새 버전이 나오면 화면 아래 알림에서 바로 업데이트할 수 있습니다. 다음 업데이트부터 보입니다.",
-          "다른 창에 다녀온 뒤 한글 입력이 끊기고 화면 왼쪽 위에 작은 입력 창이 뜨던 문제를 고쳤습니다(1.1.4).",
-          "작품을 여러 PC에서 쓰면 모든 PC를 업데이트해 주세요. 1.1.1에서 다시 저장하면 진행 상태, 라벨, 표지 같은 새 정보가 사라집니다."
+          "여러 회차를 한 화면에서 이어 쓰는 이어쓰기를 넣었습니다.",
+          "작품 홈에서 작품을 분류하고 즐겨찾기로 표시할 수 있습니다.",
+          "내보낼 때 제목 간격을 정하고, 제목을 빼거나 회차별 ZIP으로 저장할 수 있습니다.",
+          "플롯 카드의 네 변 어디서나 선을 잇고 카드 크기를 바꿀 수 있습니다.",
+          "작품을 여러 PC에서 쓰면 모든 PC를 업데이트해 주세요. 1.1.5 이하에서 다시 저장하면 작품 분류, 즐겨찾기, 플롯 선의 위치 같은 새 정보가 사라집니다. 원고는 그대로입니다."
         ],
-        "page": "https://github.com/cov-2026/cov-releases/releases/tag/v1.1.5",
-        "url": "https://github.com/cov-2026/cov-releases/releases/download/v1.1.5/COVwriter.exe",
-        "sha256": "415de99d2cc9e2da5982310ecf4167ffaf37d6f0f06257affe16b24866aa9d17",
-        "size": 1953792
+        "page": "https://github.com/cov-2026/cov-releases/releases/tag/v1.1.6",
+        "url": "https://github.com/cov-2026/cov-releases/releases/download/v1.1.6/COVwriter.exe",
+        "sha256": "127c694f88ba6b6336c477b18688b6ca1fcf4e9685dab5c20b87bf2ced5109f9",
+        "size": 2125824
       }
     }
   }
