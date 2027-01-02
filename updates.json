@@ -45,6 +45,15 @@
         "url": "https://github.com/cov-2026/cov-releases/releases/download/v1.1.6/COVwriter.exe",
         "sha256": "127c694f88ba6b6336c477b18688b6ca1fcf4e9685dab5c20b87bf2ced5109f9",
         "size": 2125824
+      },
+      "android": {
+        "version": "1.1.6",
+        "code": 8,
+        "notes": [
+          "저장에 실패한 글이 구글 드라이브의 글로 덮이던 문제를 고쳤습니다.",
+          "더 보기 아이콘과 안내 문구를 다듬었습니다."
+        ],
+        "page": "https://github.com/cov-2026/cov-releases/releases/tag/writer-android-8"
       }
     }
   }
